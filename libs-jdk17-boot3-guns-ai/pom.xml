@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+        <parent>
+        <groupId>com.javaguns</groupId>
+        <artifactId>guns</artifactId>
+        <version>8.4.0</version>
+        <relativePath>../pom-guns.xml</relativePath>
+    </parent>
+    <groupId>com.javaguns.roses</groupId>
+
+    <artifactId>libs-jdk17-boot3-guns-ai</artifactId>
+
+    <packaging>jar</packaging>
+
+    <name>libs-jdk17-boot3-guns-ai</name>
+    <description>适用在AI业务场景，Reactor规范的模块</description>
+
+    <dependencies>
+
+        <!-- 基本开发sdk -->
+        <dependency>
+            <groupId>com.javaguns.roses</groupId>
+            <artifactId>libs-jdk17-boot3-guns-core</artifactId>
+            <version>${guns.version}</version>
+        </dependency>
+
+        <!-- Flux交互需要的包 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-webflux</artifactId>
+        </dependency>
+
+    </dependencies>
+
+</project>

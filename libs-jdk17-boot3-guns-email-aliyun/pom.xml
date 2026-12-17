@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+        <parent>
+        <groupId>com.javaguns</groupId>
+        <artifactId>guns</artifactId>
+        <version>8.4.0</version>
+        <relativePath>../pom-guns.xml</relativePath>
+    </parent>
+    <groupId>com.javaguns.roses</groupId>
+
+    <artifactId>libs-jdk17-boot3-guns-email-aliyun</artifactId>
+
+    <packaging>jar</packaging>
+
+    <name>libs-jdk17-boot3-guns-email-aliyun</name>
+    <description>邮件发送的aliyun的实现</description>
+
+    <dependencies>
+
+        <!--基础依赖-->
+        <dependency>
+            <groupId>com.javaguns.roses</groupId>
+            <artifactId>libs-jdk17-boot3-guns-core</artifactId>
+            <version>${guns.version}</version>
+        </dependency>
+
+        <!--阿里云邮件发送的sdk-->
+        <dependency>
+            <groupId>com.aliyun</groupId>
+            <artifactId>aliyun-java-sdk-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.aliyun</groupId>
+            <artifactId>aliyun-java-sdk-dm</artifactId>
+        </dependency>
+
+    </dependencies>
+
+</project>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+        <parent>
+        <groupId>com.javaguns</groupId>
+        <artifactId>guns</artifactId>
+        <version>8.4.0</version>
+        <relativePath>../pom-guns.xml</relativePath>
+    </parent>
+    <groupId>com.javaguns.roses</groupId>
+
+    <artifactId>config-jdk17-boot3-guns-kernel</artifactId>
+
+    <packaging>jar</packaging>
+
+    <name>config-jdk17-boot3-guns-kernel</name>
+    <description>kernel模块自动装配器</description>
+
+    <dependencies>
+
+        <!-- 基础业务包 -->
+        <dependency>
+            <groupId>com.javaguns.roses</groupId>
+            <artifactId>libs-jdk17-boot3-guns-business</artifactId>
+            <version>${guns.version}</version>
+        </dependency>
+
+        <!-- 引入人员导入导出的包 -->
+        <dependency>
+            <groupId>com.javaguns.ent</groupId>
+            <artifactId>plugin-jdk17-boot3-guns-user-expand</artifactId>
+            <version>${guns.version}</version>
+        </dependency>
+
+        <!-- 默认加入websocket包 -->
+        <dependency>
+            <groupId>com.javaguns.ent</groupId>
+            <artifactId>plugin-jdk17-boot3-guns-websocket</artifactId>
+            <version>${guns.version}</version>
+        </dependency>
+
+        <!-- SQL增量更新包 -->
+        <dependency>
+            <groupId>com.javaguns.roses</groupId>
+            <artifactId>libs-jdk17-boot3-guns-sql-resources</artifactId>
+            <version>${guns.version}</version>
+        </dependency>
+
+        <!-- redis,使用jedis客户端排除lettuce -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-redis</artifactId>
+            <optional>true</optional>
+        </dependency>
+
+        <!-- 自动配置核心注解 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-autoconfigure</artifactId>
+        </dependency>
+
+        <!-- 自动配置注解处理器（生成元数据） -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-configuration-processor</artifactId>
+            <optional>true</optional>
+        </dependency>
+
+    
+        <!-- 上游 roses-kernel 聚合的公共依赖（平铺后按原子模块继承面补齐） -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-annotations</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-all</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.alibaba</groupId>
+            <artifactId>fastjson</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.baomidou</groupId>
+            <artifactId>mybatis-plus-spring-boot3-starter</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.alibaba</groupId>
+            <artifactId>druid</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artifactId>jjwt</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.github.whvcse</groupId>
+            <artifactId>easy-captcha</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.github.oshi</groupId>
+            <artifactId>oshi-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>jakarta.servlet</groupId>
+            <artifactId>jakarta.servlet-api</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-web</artifactId>
+        </dependency>
+</dependencies>
+
+</project>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+        <parent>
+        <groupId>com.javaguns</groupId>
+        <artifactId>guns</artifactId>
+        <version>8.4.0</version>
+        <relativePath>../pom-guns.xml</relativePath>
+    </parent>
+    <groupId>com.javaguns.roses</groupId>
+
+    <artifactId>libs-jdk17-boot3-guns-sql-resources</artifactId>
+
+    <packaging>jar</packaging>
+
+    <name>libs-jdk17-boot3-guns-sql-resources</name>
+    <description>Guns系统所应用的所有升级SQL，Mysql的</description>
+
+</project>

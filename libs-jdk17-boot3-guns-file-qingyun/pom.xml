@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+        <parent>
+        <groupId>com.javaguns</groupId>
+        <artifactId>guns</artifactId>
+        <version>8.4.0</version>
+        <relativePath>../pom-guns.xml</relativePath>
+    </parent>
+    <groupId>com.javaguns.roses</groupId>
+
+    <artifactId>libs-jdk17-boot3-guns-file-qingyun</artifactId>
+
+    <packaging>jar</packaging>
+
+    <name>libs-jdk17-boot3-guns-file-qingyun</name>
+    <description>qingyun文件存储的实现</description>
+
+    <dependencies>
+
+        <!--青云的OSS-->
+        <dependency>
+            <groupId>com.yunify</groupId>
+            <artifactId>qingstor.sdk.java</artifactId>
+            <version>${qingyun.oss.version}</version>
+        </dependency>
+
+    
+        <!-- 上游 kernel-d-file / kernel-d-sms 聚合继承的基础依赖（平铺后补齐） -->
+        <dependency>
+            <groupId>com.javaguns.roses</groupId>
+            <artifactId>libs-jdk17-boot3-guns-core</artifactId>
+            <version>${guns.version}</version>
+        </dependency>
+</dependencies>
+
+</project>

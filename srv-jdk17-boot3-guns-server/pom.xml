@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+        <parent>
+        <groupId>com.javaguns</groupId>
+        <artifactId>guns</artifactId>
+        <version>8.4.0</version>
+        <relativePath>../pom-guns.xml</relativePath>
+    </parent>
+    <groupId>com.javaguns</groupId>
+
+    <artifactId>srv-jdk17-boot3-guns-server</artifactId>
+
+    <name>srv-jdk17-boot3-guns-server</name>
+    <description>Guns主项目</description>
+
+    <packaging>jar</packaging>
+
+    <dependencies>
+
+        <dependency>
+            <groupId>com.javaguns.ent</groupId>
+            <artifactId>plugin-jdk17-boot3-guns-wecom</artifactId>
+            <version>${guns.version}</version>
+        </dependency>
+
+        <!-- 企业版整合包 -->
+        <dependency>
+            <groupId>com.javaguns.ent</groupId>
+            <artifactId>libs-jdk17-boot3-guns-ent-integration</artifactId>
+            <version>${guns.version}</version>
+            <type>pom</type>
+        </dependency>
+
+        <!-- Guns基础核心包 -->
+        <dependency>
+            <groupId>com.javaguns.roses</groupId>
+            <artifactId>config-jdk17-boot3-guns-kernel</artifactId>
+            <version>${guns.version}</version>
+        </dependency>
+
+        <!--数据库驱动,可根据自己需要自行删减-->
+        <dependency>
+            <groupId>mysql</groupId>
+            <artifactId>mysql-connector-java</artifactId>
+            <version>${mysql-connector-java.version}</version>
+        </dependency>
+
+        <!--测试-->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+
+        <!--Properties自动扫描-->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-configuration-processor</artifactId>
+            <optional>true</optional>
+        </dependency>
+
+    </dependencies>
+
+    <build>
+        <finalName>${project.artifactId}</finalName>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>repackage</goal>
+                        </goals>
+                    </execution>
+                </executions>
+                <configuration>
+                    <excludes>
+                        <exclude>
+                            <groupId>org.projectlombok</groupId>
+                            <artifactId>lombok</artifactId>
+                        </exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

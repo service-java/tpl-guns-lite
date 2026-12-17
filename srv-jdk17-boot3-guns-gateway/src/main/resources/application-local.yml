@@ -1,0 +1,21 @@
+server:
+  port: 11101
+
+spring:
+  cloud:
+    nacos:
+      discovery:
+        server-addr: localhost:8848
+    sentinel:
+      transport:
+        dashboard: localhost:8999
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+      password: ${BOOM_REDIS_PASSWORD:}
+
+# 请求鉴权token的密钥，默认过期时间1天，单位：秒
+jwt:
+  jwtSecret: ${BOOM_JWT_SECRET:}
+  expiredSeconds: 604800
