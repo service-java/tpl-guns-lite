@@ -23,7 +23,7 @@ CREATE TABLE `ent_tenant`  (
 ) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '租户信息' ROW_FORMAT = Dynamic;
 
 -- 初始化默认租户
-INSERT INTO `ent_tenant`(`tenant_id`, `tenant_code`, `tenant_name`, `tenant_logo`, `company_name`, `company_address`, `company_social_code`, `email`, `safe_phone`, `status_flag`, `active_date`, `expire_date`, `expand_field`, `version_flag`, `del_flag`, `create_time`, `create_user`, `update_time`, `update_user`) VALUES (1, 'root', '根管理端', 10000, NULL, NULL, NULL, 'root@javaguns.com', '1001', 1, '2023-01-01 00:00:00', '2099-01-01 00:00:00', NULL, 0, 'N', NULL, NULL, NULL, NULL);
+INSERT INTO `ent_tenant`(`tenant_id`, `tenant_code`, `tenant_name`, `tenant_logo`, `company_name`, `company_address`, `company_social_code`, `email`, `safe_phone`, `status_flag`, `active_date`, `expire_date`, `expand_field`, `version_flag`, `del_flag`, `create_time`, `create_user`, `update_time`, `update_user`) VALUES (1, 'root', '根管理端', 10000, NULL, NULL, NULL, 'example@example.com', '1001', 1, '2023-01-01 00:00:00', '2099-01-01 00:00:00', NULL, 0, 'N', NULL, NULL, NULL, NULL);
 
 -- 初始化应用和菜单
 INSERT INTO `sys_app`(`app_id`, `app_name`, `app_code`, `app_icon`, `status_flag`, `app_sort`, `remark`, `expand_field`, `version_flag`, `del_flag`, `create_time`, `create_user`, `update_time`, `update_user`) VALUES (1701801589128577026, '租户中心', 'tenant_center', 1701802464433684482, 1, 1000.00, '针对同一个功能模块，使用不同维度的数据进行管理', NULL, 1, 'N', '2023-09-13 11:34:51', 1339550467939639299, '2023-09-13 11:36:19', 1339550467939639299);

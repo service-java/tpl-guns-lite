@@ -192,9 +192,9 @@ INSERT INTO `sys_config` VALUES (1350666094452482049, '获取XSS排除过滤的u
 INSERT INTO `sys_config` VALUES (1350666094452482050, '获取XSS过滤的url范围', 'SYS_XSS_URL_INCLUDES', '/*', 'Y', NULL, 1, 'sys_config', 'N', NULL, NULL, NULL, NULL);
 INSERT INTO `sys_config` VALUES (1356246056131649538, 'websocket的ws-url', 'WEB_SOCKET_WS_URL', 'ws://localhost:8000/api/webSocket/{token}', 'Y', '', 1, 'sys_config', 'N', '2021-02-01 22:20:32', 1339550467939639299, '2023-05-11 11:10:28', 1339550467939639299);
 INSERT INTO `sys_config` VALUES (1367118984192843778, '邮件是否启用账号密码验证', 'SYS_EMAIL_ENABLE_AUTH', 'true', 'N', '', 1, 'java_mail_config', 'N', '2021-03-03 22:25:40', 1339550467939639299, '2021-03-03 22:25:43', 1339550467939639299);
-INSERT INTO `sys_config` VALUES (1367119064924807169, '邮箱的账号', 'SYS_EMAIL_ACCOUNT', 'xxx@126.com', 'N', '', 1, 'java_mail_config', 'N', '2021-03-03 22:26:00', 1339550467939639299, NULL, NULL);
+INSERT INTO `sys_config` VALUES (1367119064924807169, '邮箱的账号', 'SYS_EMAIL_ACCOUNT', 'example@example.com', 'N', '', 1, 'java_mail_config', 'N', '2021-03-03 22:26:00', 1339550467939639299, NULL, NULL);
 INSERT INTO `sys_config` VALUES (1367119226749444098, '邮箱的密码或者授权码', 'SYS_EMAIL_PASSWORD', 'xxx', 'N', '', 1, 'java_mail_config', 'N', '2021-03-03 22:26:38', 1339550467939639299, NULL, NULL);
-INSERT INTO `sys_config` VALUES (1367119286195314689, '邮箱的发送方邮箱', 'SYS_EMAIL_SEND_FROM', 'xxx@126.com', 'Y', '', 1, 'java_mail_config', 'N', '2021-03-03 22:26:52', 1339550467939639299, NULL, NULL);
+INSERT INTO `sys_config` VALUES (1367119286195314689, '邮箱的发送方邮箱', 'SYS_EMAIL_SEND_FROM', 'example@example.com', 'Y', '', 1, 'java_mail_config', 'N', '2021-03-03 22:26:52', 1339550467939639299, NULL, NULL);
 INSERT INTO `sys_config` VALUES (1367119399810621441, '是否开启tls', 'SYS_EMAIL_START_TLS_ENABLE', 'true', 'N', '使用 STARTTLS安全连接，STARTTLS是对纯文本通信协议的扩展。它将纯文本连接升级为加密连接（TLS或SSL）， 而不是使用一个单独的加密通信端口。', 1, 'java_mail_config', 'N', '2021-03-03 22:27:19', 1339550467939639299, NULL, NULL);
 INSERT INTO `sys_config` VALUES (1367119457260003329, 'SSL安全连接', 'SYS_EMAIL_TLS_ENABLE', 'true', 'N', '', 1, 'java_mail_config', 'N', '2021-03-03 22:27:33', 1339550467939639299, '2021-03-03 22:28:33', 1339550467939639299);
 INSERT INTO `sys_config` VALUES (1367119505888763905, '指定的端口连接到在使用指定的套接字工厂', 'SYS_EMAIL_SOCKET_FACTORY_PORT', '465', 'Y', '', 1, 'java_mail_config', 'N', '2021-03-03 22:27:45', 1339550467939639299, NULL, NULL);
@@ -895,7 +895,7 @@ CREATE TABLE `sys_user`  (
   PRIMARY KEY (`user_id`) USING BTREE
 ) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '系统用户' ROW_FORMAT = Dynamic;
 
-INSERT INTO `sys_user` VALUES (1339550467939639299, '管理员', NULL, 'admin', 'ab94f1a029e3eda398cd054cdc3acfd7', '2dxzcmp9', 10000, '2020-12-01', 'M', 'sn93@qq.com', '18266668888', NULL, 'Y', 1, 2, '127.0.0.1', '2023-07-11 18:44:49', 1.00, NULL, NULL, 2, 'N', '2020-12-17 20:40:31', -1, '2023-05-23 11:34:38', -1, NULL);
+INSERT INTO `sys_user` VALUES (1339550467939639299, '管理员', NULL, 'admin', 'ab94f1a029e3eda398cd054cdc3acfd7', '2dxzcmp9', 10000, '2020-12-01', 'M', 'example@example.com', '13800000000', NULL, 'Y', 1, 2, '127.0.0.1', '2023-07-11 18:44:49', 1.00, NULL, NULL, 2, 'N', '2020-12-17 20:40:31', -1, '2023-05-23 11:34:38', -1, NULL);
 INSERT INTO `sys_user` VALUES (1678652551806959618, '张三', NULL, 'zhangsan', '5e4a4cd54816f15983b793f189fae871', 'ls79ab85', 10000, NULL, 'F', NULL, NULL, NULL, 'N', 1, 2, '127.0.0.1', '2023-07-11 18:44:18', 1000.00, NULL, NULL, 3, 'N', '2023-07-11 14:28:51', 1339550467939639299, '2023-07-11 18:45:04', 1339550467939639299, NULL);
 
 CREATE TABLE `sys_user_data_scope`  (
